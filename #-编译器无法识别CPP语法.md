@@ -27,7 +27,7 @@ namespace XXX {
 
 此时你可能会翻查 *.vcxproj 文件，但我不建议你这么做。xml中保存的依然是VS中项目配置GUI上对应的内容，我们需要知道的是：
 
-**CMake 怎么生成 *.vcxproj 的**
+**CMake 怎么生成 \*.vcxproj 的**
 
 我在 CMake 构建目录找到一个 CMakeCache.txt 文件，里面定义了 CMake 生成 *.vcxproj 需要的参数（小框部分：错误示范）
 
